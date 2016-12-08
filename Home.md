@@ -9,6 +9,6 @@ Welcome to the Halli-Galli-Online wiki!
 * 안소현 (ansh4393@gmail.com)
 
 ***
-# [Introduction](https://github.com/Bejita123/Halli-Galli-Online/wiki/Introductoin)
+# [Introduction](https://github.com/sohyeonAn/Net_HalliGalli/wiki/Introductoin)
 
-# [Program Guide](https://github.com/Bejita123/Halli-Galli-Online/wiki/Program Guide)
+# [Program Guide](https://github.com/sohyeonAn/Net_HalliGalli/wiki/Program Guide)

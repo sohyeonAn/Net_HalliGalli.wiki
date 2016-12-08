@@ -9,3 +9,10 @@
 ***
 * ClientStart is first class of game. And this class rule the total clients.
 * HalliGalliClient class run game and connect with HalliGalliServer.
+
+***
+
+# 3. Outline of GUI
+
+***
+*  it is make by javaSwing and awt.

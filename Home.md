@@ -10,5 +10,3 @@ Welcome to the Halli-Galli-Online wiki!
 
 ***
 # [Introduction](https://github.com/sohyeonAn/Net_HalliGalli/wiki/Introductoin)
-
-# [Program Guide](https://github.com/sohyeonAn/Net_HalliGalli/wiki/Program Guide)

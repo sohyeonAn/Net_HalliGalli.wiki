@@ -4,8 +4,10 @@
 ## 1.1 Contents
 
 ***
-Basic rules are similar to original halli-galli. it have **extra rules** like combo and **items** like hidden card.
-And **ranking system** motivates player.
+* Basic rules are similar to original halli-galli. it have **extra rules** like combo and **items** like hidden card.
+And **ranking system** motivates player. 
+* Item (auot,change,secret card) and Combo System increase the fun
+ 
 
 
 ***
